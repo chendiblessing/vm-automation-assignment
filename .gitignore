@@ -1,0 +1,14 @@
+# Ignore VMware files
+*.vmdk
+*.vmem
+*.vmsd
+*.vmx
+*.vmxf
+*.nvram
+
+# Ignore Vagrant's internal folder
+.vagrant/
+
+# Ignore OVF exported folders (to keep repo clean)
+*.ovf
+*.mf
