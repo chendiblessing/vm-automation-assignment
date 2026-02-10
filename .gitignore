@@ -5,6 +5,7 @@
 *.vmx
 *.vmxf
 *.nvram
+*.iso
 
 # Ignore Vagrant's internal folder
 .vagrant/
